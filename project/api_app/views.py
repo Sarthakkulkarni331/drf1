@@ -7,7 +7,7 @@ from rest_framework import status
 
 # Create your views here.
 @api_view(['GET'])
-def student(request):
+def student(request ):
     
     if request.method == 'GET':
         student = Students.objects.all()
